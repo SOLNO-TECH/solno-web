@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://solno.com.mx/sitemap.xml
+
+# Bloquear archivos innecesarios
+Disallow: /api/
+Disallow: /_next/
+
